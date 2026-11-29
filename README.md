@@ -1,55 +1,81 @@
-# Compound Interest Calculator
+# Check if a Number is Even or Odd
 
 ## 📌 Project Description
-This project is a simple Compound Interest Calculator developed using JavaScript. It calculates the final amount after a specified period using the compound interest formula.
+This project is a simple JavaScript program that checks whether a given number is even or odd. It uses a function and the modulus (`%`) operator to determine whether a number is completely divisible by 2.
 
-The program uses predefined values for the principal amount, annual interest rate, compounding frequency, and time period to calculate the final amount.
+The program demonstrates basic JavaScript concepts such as functions, conditional statements (`if-else`), return values, and console output.
 
-## 🧮 Formula
+## 🚀 Features
+- Checks whether a number is even or odd.
+- Uses a reusable JavaScript function.
+- Implements the modulus (`%`) operator.
+- Uses strict equality (`===`) for comparison.
+- Displays results in the browser console.
 
-A=P(1+(r/n))^nt
-
-Where:
-- **A** = Final amount
-- **P** = Principal amount
-- **r** = Annual interest rate (in decimal)
-- **n** = Number of times interest is compounded per year
-- **t** = Time period in years
-
-## ⚙️ Technologies Used
+## 🛠️ Technologies Used
+- HTML5
 - JavaScript
 
-## 💻 Input Values
+## 📂 Project Structure
 
-| Parameter | Value |
-|---|---:|
-| Principal (P) | 10,000 |
-| Interest Rate (r) | 0.05 (5%) |
-| Compounding Frequency (n) | 4 |
-| Time (t) | 2 years |
+```text
+Even-Odd-Checker/
+│
+├── index.html
+├── style.js
+└── README.md
+```
 
-## 🚀 How to Run
-1. Clone or download this repository.
-2. Open the project folder in VS Code.
-3. Run the JavaScript file using Node.js:
+## 💻 How It Works
 
-   ```bash
-   node index.js
-   ```
+The program defines a function named `CalculateOddOrEven(num)`.
+
+- If the remainder after dividing a number by 2 is `0`, the function returns `"Even"`.
+- Otherwise, it returns `"Odd"`.
+
+### JavaScript Code
+
+```javascript
+function CalculateOddOrEven(num) {
+    if (num % 2 === 0) {
+        return "Even";
+    } else {
+        return "Odd";
+    }
+}
+
+console.log("2 is ", CalculateOddOrEven(2));
+console.log("3 is ", CalculateOddOrEven(3));
+console.log("4 is ", CalculateOddOrEven(4));
+console.log("5 is ", CalculateOddOrEven(5));
+```
 
 ## 📤 Expected Output
 
 ```text
-Compound Interest is : 11044.86
+2 is Even
+3 is Odd
+4 is Even
+5 is Odd
 ```
 
-## 📚 Learning Outcomes
-- Understanding JavaScript functions.
-- Using variables and arithmetic operators.
-- Implementing mathematical formulas in JavaScript.
-- Using the exponentiation operator (`**`).
-- Returning values from functions.
-- Displaying output using `console.log()`.
+## ▶️ How to Run the Project
 
-## 👨‍💻 Author
-Developed as a JavaScript practice project to understand functions and mathematical calculations.
+1. Download or clone this repository.
+2. Open the project folder in VS Code.
+3. Open `index.html` in your browser.
+4. Open Developer Tools by pressing `F12`.
+5. Navigate to the Console tab to view the output.
+
+## 🎯 Learning Outcomes
+Through this project, I learned:
+- How to define and call JavaScript functions.
+- How to use conditional statements.
+- How the modulus operator works.
+- How to return values from functions.
+- How to display output using `console.log()`.
+
+---
+
+**Project:** Check if a Number is Even or Odd  
+**Language:** JavaScript
