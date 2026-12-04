@@ -1,81 +1,84 @@
-# Check if a Number is Even or Odd
+# JavaScript Number Operations
 
 ## 📌 Project Description
-This project is a simple JavaScript program that checks whether a given number is even or odd. It uses a function and the modulus (`%`) operator to determine whether a number is completely divisible by 2.
 
-The program demonstrates basic JavaScript concepts such as functions, conditional statements (`if-else`), return values, and console output.
+This project contains different JavaScript functions to perform basic mathematical operations on numbers. It demonstrates the use of functions, loops, conditional statements, arithmetic operators, and return values in JavaScript.
+
+The project focuses on solving common number-based programming problems using user-defined functions.
 
 ## 🚀 Features
-- Checks whether a number is even or odd.
-- Uses a reusable JavaScript function.
-- Implements the modulus (`%`) operator.
-- Uses strict equality (`===`) for comparison.
-- Displays results in the browser console.
+
+The project includes the following operations:
+
+1. **Sum of First N Natural Numbers**
+   - Calculates the sum of all natural numbers from 1 to the given number.
+   - Example: `5 = 1 + 2 + 3 + 4 + 5 = 15`
+
+2. **Multiplication Table**
+   - Generates the multiplication table of a given number from 1 to 10.
+   - Example: `5 × 1 = 5` to `5 × 10 = 50`
+
+3. **Prime Number Checker**
+   - Checks whether a number is prime or not.
+   - A prime number is a number greater than 1 that has exactly two factors: 1 and itself.
+
+4. **Factorization**
+   - Finds and displays all factors of a given number.
+   - Example: Factors of 153 are 1, 3, 9, 17, 51, and 153.
+
+5. **Sum of Digits**
+   - Calculates the sum of all individual digits of a number.
+   - Example: `139 = 1 + 3 + 9 = 13`
+
+6. **Armstrong Number Checker**
+   - Checks whether a number is an Armstrong number.
+   - An Armstrong number is equal to the sum of its digits raised to the power of the total number of digits.
+   - Example: `153 = 1³ + 5³ + 3³ = 153`
 
 ## 🛠️ Technologies Used
-- HTML5
+
 - JavaScript
+- HTML (for basic project structure, if required)
 
 ## 📂 Project Structure
 
 ```text
-Even-Odd-Checker/
+JavaScript-Number-Operations/
 │
 ├── index.html
-├── style.js
+├── script.js
 └── README.md
-```
-
-## 💻 How It Works
-
-The program defines a function named `CalculateOddOrEven(num)`.
-
-- If the remainder after dividing a number by 2 is `0`, the function returns `"Even"`.
-- Otherwise, it returns `"Odd"`.
-
-### JavaScript Code
-
-```javascript
-function CalculateOddOrEven(num) {
-    if (num % 2 === 0) {
-        return "Even";
-    } else {
-        return "Odd";
-    }
-}
-
-console.log("2 is ", CalculateOddOrEven(2));
-console.log("3 is ", CalculateOddOrEven(3));
-console.log("4 is ", CalculateOddOrEven(4));
-console.log("5 is ", CalculateOddOrEven(5));
-```
-
-## 📤 Expected Output
-
-```text
-2 is Even
-3 is Odd
-4 is Even
-5 is Odd
 ```
 
 ## ▶️ How to Run the Project
 
-1. Download or clone this repository.
+1. Clone or download the repository.
 2. Open the project folder in VS Code.
-3. Open `index.html` in your browser.
-4. Open Developer Tools by pressing `F12`.
-5. Navigate to the Console tab to view the output.
+3. Make sure the JavaScript file is linked correctly in your HTML file.
+4. Open the HTML file in a browser.
+5. Open the browser console using `F12` or `Ctrl + Shift + J` to see the output.
 
-## 🎯 Learning Outcomes
-Through this project, I learned:
-- How to define and call JavaScript functions.
-- How to use conditional statements.
-- How the modulus operator works.
-- How to return values from functions.
-- How to display output using `console.log()`.
+Alternatively, you can run the JavaScript file using Node.js:
+
+```bash
+node script.js
+```
+
+## 📖 Concepts Learned
+
+- JavaScript Functions
+- For Loops and While Loops
+- If-Else Statements
+- Modulus Operator (`%`)
+- Exponentiation Operator (`**`)
+- Type Conversion (`toString()`)
+- Mathematical Operations
+- Return Statements
+
+## 🎯 Learning Outcome
+
+Through this project, I practiced implementing mathematical logic using JavaScript functions and loops. It helped strengthen my understanding of problem-solving, conditional statements, iteration, and number manipulation.
 
 ---
 
-**Project:** Check if a Number is Even or Odd  
-**Language:** JavaScript
+**Author:** Devansh Durgapal
