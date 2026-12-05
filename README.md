@@ -1,84 +1,70 @@
-# JavaScript Number Operations
+# JavaScript Array Operations
 
 ## 📌 Project Description
-
-This project contains different JavaScript functions to perform basic mathematical operations on numbers. It demonstrates the use of functions, loops, conditional statements, arithmetic operators, and return values in JavaScript.
-
-The project focuses on solving common number-based programming problems using user-defined functions.
+This project demonstrates basic array operations using JavaScript. It contains three functions that perform different operations on an array, including finding the maximum number, calculating the sum of all elements, and counting the odd numbers.
 
 ## 🚀 Features
 
-The project includes the following operations:
+### 1. Find Maximum Number (`MaxNumber`)
+- Takes an array of numbers as input.
+- Iterates through the array using a `for` loop.
+- Compares each element to find the largest number.
+- Returns the maximum number.
 
-1. **Sum of First N Natural Numbers**
-   - Calculates the sum of all natural numbers from 1 to the given number.
-   - Example: `5 = 1 + 2 + 3 + 4 + 5 = 15`
+### 2. Sum of All Elements (`SumOfNumber`)
+- Uses a predefined array of numbers.
+- Initializes the sum to `0`.
+- Iterates through the array and adds each element.
+- Returns the total sum.
 
-2. **Multiplication Table**
-   - Generates the multiplication table of a given number from 1 to 10.
-   - Example: `5 × 1 = 5` to `5 × 10 = 50`
+### 3. Count Odd Numbers (`CountOdd`)
+- Takes an array of numbers as input.
+- Checks each element using the modulo (`%`) operator.
+- Counts numbers that are not divisible by 2.
+- Returns the total count of odd numbers.
 
-3. **Prime Number Checker**
-   - Checks whether a number is prime or not.
-   - A prime number is a number greater than 1 that has exactly two factors: 1 and itself.
-
-4. **Factorization**
-   - Finds and displays all factors of a given number.
-   - Example: Factors of 153 are 1, 3, 9, 17, 51, and 153.
-
-5. **Sum of Digits**
-   - Calculates the sum of all individual digits of a number.
-   - Example: `139 = 1 + 3 + 9 = 13`
-
-6. **Armstrong Number Checker**
-   - Checks whether a number is an Armstrong number.
-   - An Armstrong number is equal to the sum of its digits raised to the power of the total number of digits.
-   - Example: `153 = 1³ + 5³ + 3³ = 153`
-
-## 🛠️ Technologies Used
-
+## 💻 Technologies Used
 - JavaScript
-- HTML (for basic project structure, if required)
+- For Loops
+- Functions
+- Arrow Functions
+- Arrays
+- Conditional Statements
+- Modulo Operator (`%`)
 
 ## 📂 Project Structure
 
 ```text
-JavaScript-Number-Operations/
+JavaScript-Array-Operations/
 │
 ├── index.html
 ├── script.js
 └── README.md
 ```
 
-## ▶️ How to Run the Project
+## ▶️ Example Input
 
-1. Clone or download the repository.
-2. Open the project folder in VS Code.
-3. Make sure the JavaScript file is linked correctly in your HTML file.
-4. Open the HTML file in a browser.
-5. Open the browser console using `F12` or `Ctrl + Shift + J` to see the output.
-
-Alternatively, you can run the JavaScript file using Node.js:
-
-```bash
-node script.js
+```javascript
+let arrNum = [4, 8, 2, 11, 6, 7, 10];
 ```
 
-## 📖 Concepts Learned
+## 📤 Expected Output
 
-- JavaScript Functions
-- For Loops and While Loops
-- If-Else Statements
-- Modulus Operator (`%`)
-- Exponentiation Operator (`**`)
-- Type Conversion (`toString()`)
-- Mathematical Operations
-- Return Statements
+```text
+Maximum number: 11
+Sum of all elements: 48
+Count of odd numbers: 2
+```
 
-## 🎯 Learning Outcome
+## 🎯 Learning Outcomes
+Through this project, I practiced:
 
-Through this project, I practiced implementing mathematical logic using JavaScript functions and loops. It helped strengthen my understanding of problem-solving, conditional statements, iteration, and number manipulation.
+- Working with arrays in JavaScript.
+- Implementing loops to traverse arrays.
+- Using functions to perform specific operations.
+- Understanding arrow functions.
+- Applying conditional statements.
+- Using the modulo operator to identify odd numbers.
 
----
-
-**Author:** Devansh Durgapal
+## 👨‍💻 Author
+Developed as part of my JavaScript programming practice to improve problem-solving and logical thinking skills.
